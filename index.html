@@ -1,0 +1,797 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Природные зоны (6)</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="1c73e57c-5871-8111-9763-c421de804078" class="page sans"><header><img class="page-cover-image" src="%25D0%25B3%25D0%25B5%25D0%25BC%25D0%25B8%25D0%25B3%25D0%25B8%25D0%25BB%25D0%25B5%25D1%258F.jpg" style="object-position:center 24.11%"/><div class="page-header-icon page-header-icon-with-cover"><img class="icon" src="tree-leaf-nature.svg"/></div><h1 class="page-title" dir="auto">Природные зоны (6)</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8154-b5c1-fda216fd662b" class="">Закон природной зональности (широтной поясности) открыт В.В. Докучаевым в конце XIX века.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ec-b0d1-dc97cf555a85" class="">(Закон высотной поясности - А. Гумбольдт)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a3-a7e6-c23a36015293" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8151-a287-f97c28003a0f" class=""><strong><span style="border-bottom:0.05em solid">В запоминании типов климата по Кёппену и природных зон может быть полезна такая карта идеального материка:</span></strong></p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81ff-a5df-f228b407ca12" class="image" style="text-align:left"><a href="Untitled.png"><img style="width:528px" src="Untitled.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b3-8203-cd45c60486cf" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812d-81a5-fb862fc70c69" class="">Идеальный материк тем толще, чем больше суши на данной широте. На нем нет гор. Идея - показать, как распределились бы природные зоны по поверхности суши без влияния азональных факторов (например, орографии).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e0-ac27-f75b35314e30" class="">Важнейшие закономерности:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813a-a08e-f084f2e788a6" class="bulleted-list"><li style="list-style-type:disc">Центральные части материка более аридны, чем прибрежные</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8102-823a-d64ca26006f4" class="bulleted-list"><li style="list-style-type:disc">Западные побережья в тропиках аридны (влияние холодные течения)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8149-9030-e25cf3cbf51d" class="bulleted-list"><li style="list-style-type:disc">Западные побережья в умеренных широтах гумидны (влияние западного переноса, местами - теплые течения)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a6-86e4-c5b24c2a9d86" class="bulleted-list"><li style="list-style-type:disc">Восточные побережья в целом влажнее западных (в тропиках - пассаты с океана, в умеренных широтах - муссоны)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a7-abe4-cc150979ccc7" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817d-95a1-c292c9e9f640" class=""><strong><span style="border-bottom:0.05em solid">Карта природных зон:</span></strong></p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-814b-ab96-fe16046cd91e" class="image" style="text-align:left"><a href="Untitled%201.png"><img style="width:912px" src="Untitled%201.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8175-955a-fceb25f9213b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8156-a688-f5b41e0bfeed" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8185-900d-e097a181264f" class=""><strong><span style="border-bottom:0.05em solid">Азональные природные комплексы</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817f-bbeb-d30043099e3b" class="">АПК - те, которые можно встретить в разных природных зонах.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b3-80b4-fa6278edff61" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812d-a14a-fecd9ea97d9b" class=""><strong><span style="border-bottom:0.05em solid">Некоторые примеры азональных ландшафтов:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1eb3e57c-5871-80f9-b346-ee4a34caef13" class="numbered-list" start="1"><li><strong><span style="border-bottom:0.05em solid">Пойменные луга</span></strong> - травянистые растительные сообщества в поймах рек, затапливаемые во время половодий и паводков.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1eb3e57c-5871-804e-b091-e2c57ffa2364" class="numbered-list" start="2"><li><strong><span style="border-bottom:0.05em solid">Болота </span></strong>- ландшафты, отличающиеся избыточным увлажнением, наличием влаголюбивой растительности, мощный слой торфа в почве (если мощность торфяного горизонта составляет менее 30 см, ландшафт не считается болотом и называется “заболоченные земли”).<div style="display:contents" dir="ltr"><figure id="1eb3e57c-5871-8064-9c20-c5e59cc0adce" class="image"><a href="image.png"><img style="width:480px" src="image.png"/></a><figcaption>Карта распространения водно-болотных угодий в мире</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1eb3e57c-5871-80e5-add6-d77070e00ea8" class="">
+</p></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1eb3e57c-5871-80b6-9cb7-c5e1ef51ccd9" class="numbered-list" start="3"><li><strong><span style="border-bottom:0.05em solid">Псаммофитные растительные сообщества аккумулятивных морских берегов</span></strong><div style="display:contents" dir="ltr"><figure id="1eb3e57c-5871-8001-a689-c33b7a34d4e7" class="image"><a href="image%201.png"><img style="width:384px" src="image%201.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1eb3e57c-5871-809f-8a4a-e4b3a6842d44" class="">
+</p></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81d2-a291-c05fce9912bd" class="numbered-list" start="4"><li><strong><span style="border-bottom:0.05em solid">Марши </span></strong>- территории, затопляемые только при самых высоких приливах. Часто заболочена. Здесь формируются галофитные растительные сообщества. Лайды(поморское) = Марши (термин “лайды” используется на Белом море).</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c9-a887-f1c0359624f2" class="numbered-list" start="5"><li><strong><span style="border-bottom:0.05em solid">Ватты </span></strong>- песчаные отмели, затапливаемые во время каждого прилива и обнажающиеся в отлив. На севере Европы существует Ваттовое море, названное в честь этого ландшафта (отделено от основной акватории Северного моря цепочкой Фризских островов).<div style="display:contents" dir="ltr"><figure id="1eb3e57c-5871-8094-bb32-ce0779c9fac3" class="image"><a href="image%202.png"><img style="width:432px" src="image%202.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1eb3e57c-5871-80ef-87f2-e7bb01e0b413" class="">
+</p></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8149-a3d3-ecd6b47c8810" class="numbered-list" start="6"><li><strong><span style="border-bottom:0.05em solid">Мангровые леса</span></strong> - вечнозеленые лиственные леса, произрастающие в приливно-отливной зоне морских побережий. Распространены в нескольких природных зонах от экваториального климата до умеренного.</li></ol></div><div style="display:contents" dir="auto"><div id="1eb3e57c-5871-80b5-a627-dd985898cd73" class="column-list"><div style="display:contents" dir="auto"><div id="1eb3e57c-5871-80f3-b9e8-eec0844eb3e4" style="width:37.5%" class="column"><div style="display:contents" dir="ltr"><figure id="1eb3e57c-5871-807d-835e-fb39c456cece" class="image"><a href="image%203.png"><img style="width:336px" src="image%203.png"/></a><figcaption>Мангровые леса</figcaption></figure></div></div></div><div style="display:contents" dir="auto"><div id="1eb3e57c-5871-803c-b9de-e4ca8d9ca7ab" style="width:62.5%" class="column"><div style="display:contents" dir="ltr"><figure id="1eb3e57c-5871-80b1-acd1-e1fef8e6b036" class="image"><a href="image%204.png"><img style="width:529.357177734375px" src="image%204.png"/></a><figcaption>Карта распространения мангровых лесов</figcaption></figure></div></div></div></div></div><div style="display:contents" dir="auto"><hr id="1eb3e57c-5871-80ab-9615-ff254fb19e4e"/></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8118-9d2e-d469aca9c479" class="">Разбор природных зон по порядку</h2></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81a1-ace0-d5c21a1894a4" class="">1. Тундра</h3></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8172-b967-c49a9517ba5d" class="">Название произошло от саамского <em>tundar, tuoddar - высокая безлесная гора</em></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8178-be96-de1dde981df0" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d0-be96-f2f5b41e873e" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c4-9391-ec8f0eb0f942" class="bulleted-list"><li style="list-style-type:disc">Вечная мерзлота</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8145-aed8-fb5faeaee18f" class="bulleted-list"><li style="list-style-type:disc">немного осадков (200-300 мм), но из-за низких температур испаряемость очень низкая ⇒ Коэф-т увлажнения &gt; 1 ⇒ сильное заболачивание</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8155-8713-d96de97c59b6" class="bulleted-list"><li style="list-style-type:disc">САТ (сумма активных температур)  0-400 °C</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8158-a1d6-d1729c1087bf" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8107-8426-d6762fa80c46" class=""><strong><span style="border-bottom:0.05em solid">Почвы</span></strong> - тундровые глеевые</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f9-bd65-c3c7c8b96a6b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f7-96a5-fcc4805e91a7" class=""><strong><span style="border-bottom:0.05em solid">Виды диких растений:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-819a-a0a3-edd33340c365" class="bulleted-list"><li style="list-style-type:disc">в Арктической тундре - травы, мхи и полукустарнички в сырых западинах, микроскопические водоросли, многие участки лишены растительности</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8124-8eed-c8edad6c7a92" class="bulleted-list"><li style="list-style-type:disc">В Типичной тундре - мхи и лишайники, кустарнички, карликовые ивы и березы.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8193-adde-ed38de75ec1b" class="image"><a href="Untitled%202.png"><img style="width:432px" src="Untitled%202.png"/></a></figure></div></li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-814d-a431-cca194e9b550" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819e-a3fa-d19d33080b53" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8146-a5ae-d5791e2b2d7c" class="bulleted-list"><li style="list-style-type:disc">Оленеводство, выращивание овощей в закрытом грунте </li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81bb-961d-c9ef4cea6412" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e7-ba8d-f7c30d3362a8" class=""><strong><span style="border-bottom:0.05em solid">Экология:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8123-85fe-ca67d1af4854" class="bulleted-list"><li style="list-style-type:disc">Строительство трубопроводов ⇒ возможные утечки<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8134-b8bb-c5581b6c1101" class="image"><a href="Untitled%203.png"><img style="width:432px" src="Untitled%203.png"/></a></figure></div></li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d6-87ab-e04ea6eab27f" class="bulleted-list"><li style="list-style-type:disc">Растительный покров тундры крайне медленно восстанавливается (вытаптывание)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d5-ab49-d60dceee280c" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81b9-a82e-f3b273b45999" class="">2. Лесотундра</h3></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8134-8a39-fd65a320666d" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8106-8e43-d0da41567eff" class="bulleted-list"><li style="list-style-type:disc">Всё еще многолетняя мерзлота</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8125-b1c5-dbd9ee25f9a0" class="bulleted-list"><li style="list-style-type:disc">Всё еще активное заболачивание</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813a-a54f-ea1ce340797e" class="bulleted-list"><li style="list-style-type:disc">Температура самого теплого месяца +10 - +15 градусов</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8135-9656-e150b1ee60b8" class="image"><a href="Untitled%204.png"><img style="width:576px" src="Untitled%204.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8125-9893-dbb374641461" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8133-bc0b-df26362dd2ec" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8102-8856-e391a8bfb4a5" class="bulleted-list"><li style="list-style-type:disc">Торфянисто-глеевые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-811d-91d2-eb9b89e8d835" class="bulleted-list"><li style="list-style-type:disc">Глеево-подзолистые (подбуры)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a1-8175-cdd5e870e7ca" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d7-8de5-c51c6ad12891" class=""><strong><span style="border-bottom:0.05em solid">Виды растений:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8112-b649-f83e745628f9" class="">К растительности типичных тундр добавляются низкорослые хвойные деревья (в первую очередь лиственницы), пушистые березы</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81ff-ab18-c2a89d0d2aba" class="image"><a href="Untitled%205.png"><img style="width:240px" src="Untitled%205.png"/></a><figcaption>Лиственница Гмелина - наиболее приспособленная к крайне низким зимним температурам и малому количеству осадков.</figcaption></figure></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81f3-a478-fe5878e3cb2e" class="">3. Тайга (бореальные ландшафты)</h3></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8127-a738-ec47917bf156" class="bulleted-list"><li style="list-style-type:disc">Название - от горно-алтайского <em>тайка - горная местность</em></li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812e-aade-cdfa5be1f1c8" class="bulleted-list"><li style="list-style-type:disc">В России южная граница тайги проходит примерно через Псков, Ярославль, Нижний Новгород, Екатеринбург, Томск, Читу, Комсомольск-на-Амуре</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b6-b212-cfac61ed453a" class="image"><a href="Untitled%206.png"><img style="width:576px" src="Untitled%206.png"/></a><figcaption>Карта распространения тайги в мире. Обратите внимание - ее нет в Южном полушарии.</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8111-a0f5-de9f64a39117" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c0-99f8-e35785251982" class="bulleted-list"><li style="list-style-type:disc">Коэффициент увлажнения больше единицы, нередки болота (в частности, Васюган)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81cd-9aff-f5a6d29ba877" class="bulleted-list"><li style="list-style-type:disc">САТ 600-2000 С</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818a-9b95-f4f203b76d89" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-813c-b70d-e04b77787fb4" class="image"><a href="Untitled%207.png"><img style="width:624px" src="Untitled%207.png"/></a><figcaption>Озеро Джека Лондона, Магаданская область</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8145-8dc0-facff5d2f9df" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c0-ac8d-c29eff60d873" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8175-a0b3-cefed68f6777" class="bulleted-list"><li style="list-style-type:disc">Подзолистые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b5-bb40-c4e827367ea8" class="bulleted-list"><li style="list-style-type:disc">Мерзлотно-таежные</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8198-8ce6-fcc3b7b91023" class="bulleted-list"><li style="list-style-type:disc">Торфянисто-подзолистые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8165-9d66-dd7c141aae75" class="bulleted-list"><li style="list-style-type:disc">Дерново-подзолистые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-819a-bc23-da8139a14a5e" class="bulleted-list"><li style="list-style-type:disc">Подзолы (это другое)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8184-bd44-c59b4a815cbb" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8175-9ccd-fe623bf6dad7" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c9-849d-c1cfefcc5ff3" class="bulleted-list"><li style="list-style-type:disc">В северной тайге преобладают лиственницы и ели, кедровый стланик</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-815d-801e-e10a925ad01c" class="bulleted-list"><li style="list-style-type:disc">В Средней тайге - Ельники-Черничники и Ельники-зеленомошники, иногда сосны</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8127-b2b0-c13e85ed450e" class="bulleted-list"><li style="list-style-type:disc">В Южной тайге - Ели, сосны, мелколиственные деревья</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ea-9f86-f736603dfa95" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8124-9ea3-d9b42e033e92" class="">На севере Европы - преобладают еловые леса</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8164-9892-d193f116b26e" class="">На Урале - сосновые и еловые леса</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8198-9212-db83e403014a" class="">В Сибири и на ДВ - редкостойная лиственничная тайга</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8155-af95-e345c9b18b67" class="">(лиственницы гораздо лучше переносят сильные морозы зимой (потому что сбрасывают листву), а также меньшее количество осадков, чем сосны и ели)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8139-8392-fa810d420e3d" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a9-a413-c73bfefe948b" class=""><strong><span style="border-bottom:0.05em solid">Хозяйственная деятельность:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ec-b38c-d3fcf3a34332" class="bulleted-list"><li style="list-style-type:disc">Добыча полезных ископаемых</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810d-b08b-f007097e3dc4" class="bulleted-list"><li style="list-style-type:disc">Лесная и ц/б промышленность</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-819f-abe4-c821e3cd8068" class="bulleted-list"><li style="list-style-type:disc">Сельское хозяйство: разведение пушного зверя, собирательство, очаговое скотоводство, рыболовство</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b1-b268-d5fbf7c04019" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-814a-9e84-f4fc3f6c4af1" class="">4. Смешанные леса</h3></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b7-9812-c7ce5444da77" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81db-ada5-c4e0faa12e1a" class="bulleted-list"><li style="list-style-type:disc">600-700 мм осадков</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8171-85e9-f4593c6f55f8" class="bulleted-list"><li style="list-style-type:disc">САТ 1500-2000 градусов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81be-8a0e-dc78382a1ba8" class="bulleted-list"><li style="list-style-type:disc">Коэффициент увлажнения чуть-чуть больше единицы</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b7-b3b2-e51da481d020" class="image"><a href="Untitled%208.png"><img style="width:1026.8199462890625px" src="Untitled%208.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8114-98b8-cd47819341b9" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8117-bbda-dfa221a8f548" class=""><strong><span style="border-bottom:0.05em solid">Почвы</span></strong> - дерново-подзолистые</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d2-8fdf-e831299829c5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815a-91dc-f74ec2bd2485" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ee-b70a-f936631c1bb0" class="">Ель, сосна, дуб, клен, ясень, вяз</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8195-8861-d20880090e03" class="">(береза, ольха - не широколиственные деревья!)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f0-93d6-d84b9f249d50" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-811c-95ce-cacb228eabb5" class="">БОльшая часть смешанных лесов Европы вырублена/выжжена еще в 15-20 веках, сейчас первозданные смешанные леса можно встретить почти только в горах и на ООПТ</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815c-96fb-db613e6e67d4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f5-b519-f49e72eb672d" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8173-a5af-f9934161cae1" class="">Молочное и мясное скотоводство, выращивание зерновых и других культур (лен-долгунец, картофель и т.д.)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815f-99c9-c87bdb546b49" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81df-8ab6-f5c1397d1f1e" class="">5. Широколиственные леса</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81a4-aab0-cb3596592b31" class="image"><a href="Untitled%209.png"><img style="width:624px" src="Untitled%209.png"/></a><figcaption>Карта распространения зоны широколиственных лесов в мире. В центральной части Евразии их нет, потому что климат слишком сухой для них.</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ad-882f-ef4571bedb8a" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818e-b29e-cb19ff4c2f6c" class="bulleted-list"><li style="list-style-type:disc">Осадков много - от 600 до 2000 (!) мм</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f1-91c2-c5f372a9cc28" class="bulleted-list"><li style="list-style-type:disc">Коэффициент увлажнения чуть меньше единицы</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8115-b392-eba19a965653" class="bulleted-list"><li style="list-style-type:disc">САТ 1800-2200 градусов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b6-af0d-f37d8564b1b8" class="bulleted-list"><li style="list-style-type:disc">Мягкая зима, долгое лето</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819a-8406-c58496477f92" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81db-8095-cfc2af15e645" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ab-8ce4-e375a11fb2bb" class="bulleted-list"><li style="list-style-type:disc">Серые лесные  (на западных побережьях материков. Вторые по плодородности после черноземов)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a6-be77-c6dbae6bf721" class="bulleted-list"><li style="list-style-type:disc">Бурые лесные (на восточных побережьях)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e1-8d1a-c2ad7f8d178f" class="">Разница почв на востоке материков и на западе обусловлена тем, что на восточных побережьях климат муссонный, а на западных осадки выпадают гораздо более равномерно.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816d-b412-c2202bb6f5ff" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-810a-bcfd-f34aeff78e8c" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818f-827a-fc017487fb6c" class="">Широколиственные породы деревьев: бук, граб, дуб, вяз, ясень, клён, липа</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81c4-b8bb-c7bc6fde328a" class="image"><a href="Untitled%2010.png"><img style="width:480px" src="Untitled%2010.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8139-ba3d-ccb87bb3e4b3" class="">Продуктивность биомассы широколиственных лесов больше, чем в тайге (севернее) или степях (южнее).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-813c-8bdb-fdee0945b701" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8182-bb57-c94354150510" class="">Широколиственным лесам в плане сохранности повезло еще меньше, чем смешанным.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8116-abd2-f03eb37107de" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8180-9f81-dfc269da08fd" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81dc-9f1c-ea1ba4712422" class="">Активное скотоводство, свиноводство. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8181-9965-f41b1ceaf978" class="">Из растениеводства - зерновые, сахарная свекла, подсолнечник и проч.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8116-afd4-f49fa47e549d" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81d4-9da7-f0050d242679" class="">6. Лесостепи</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b4-8018-e955b962322d" class="image"><a href="Untitled%2011.png"><img style="width:707.977294921875px" src="Untitled%2011.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81aa-8411-dfd570f3c518" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8100-ba4d-cbbc151ec1a0" class="bulleted-list"><li style="list-style-type:disc">Испаряемость преобладает над осадками</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8139-b61a-f82be2d95400" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819f-81ea-c24432d3b8f3" class=""><strong><span style="border-bottom:0.05em solid">Почвы: </span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ee-b244-deaf1b9cfa1b" class="bulleted-list"><li style="list-style-type:disc">Серые лесные</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8188-a0f5-e724c2403038" class="bulleted-list"><li style="list-style-type:disc">Оподзоленные черноземы</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81bc-9791-d3add8136f91" class="bulleted-list"><li style="list-style-type:disc">Выщелоченные черноземы</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b2-8d6e-f5dd4eacf3f3" class="bulleted-list"><li style="list-style-type:disc">Типичные черноземы</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81bd-a147-e72885eafe43" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c0-a926-e496703c5b4c" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e0-9482-ce927f1eeebf" class="">Типичные черноземы, наравне с центральными в степях - самые плодородные почвы в мире, поэтому растениеводство в этом поясе процветает. Зерновые, масличные (подсолнечник, рапс), кормовые (кукуруза, сахарная свекла), плодово-овощные.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81dc-b7af-ff1205d0a4d5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8128-be3b-fffdfbb7b0bb" class=""><strong><span style="border-bottom:0.05em solid">Экологические проблемы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813f-b148-c8515111af5c" class="bulleted-list"><li style="list-style-type:disc">Водная эрозия. Развитие овражно-балочной сети приводит к уменьшению площади сельскохозяйственных угодий.<br/>Причины:<br/>1. На распаханных полях грунт не задернен, а значит, воде очень легко его размывать.<br/>2. Неправильная распашка склонов<br/>3. Уничтожение лесов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81e7-94fd-e5bce5621195" class="bulleted-list"><li style="list-style-type:disc">Разрушение естественной среды обитания ⇒ угроза исчезновения многих видов растений и животных</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816f-8796-dd3da66a336a" class="bulleted-list"><li style="list-style-type:disc">Загрязнение почвы, водотоков и водоемов удобрениями, пестицидами и сточными водами.</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8193-a028-c1041619a51e" class="">Лесостепи, как и степи, почти повсеместно распаханы</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8119-942c-fd412229601f" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81d9-bbda-efa7475408c0" class="">7. Степи</h3></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8102-aad9-c2bbcd72b054" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8156-bcf8-e28abfda2090" class="bulleted-list"><li style="list-style-type:disc">Жаркое лето</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81db-8921-f929adf3bec1" class="bulleted-list"><li style="list-style-type:disc">достаточно холодная зима со снежным покровом</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8108-a7fe-c906791bf1a2" class="bulleted-list"><li style="list-style-type:disc">достаточно мало осадков (250-500 мм)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8152-97dc-db7eb357d2aa" class="bulleted-list"><li style="list-style-type:disc">Коэффициент увлажнения сильно меньше единицы</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8178-8591-cfaeb9c7002a" class="bulleted-list"><li style="list-style-type:disc">САТ 2200-3400 <strong>°С</strong></li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8169-a777-ea714382c61d" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b3-af54-c04e0621b074" class="image"><a href="Untitled%2012.png"><img style="width:707.977294921875px" src="Untitled%2012.png"/></a><figcaption>Степь в Калмыкии в период цветения тюльпанов.</figcaption></figure></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-819d-a3e3-e9464841f993" class="image"><a href="Untitled%2013.png"><img style="width:1026.8199462890625px" src="Untitled%2013.png"/></a><figcaption>Ковыль</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816c-9fd7-e1cb1e566274" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8136-8181-dd19e69811e4" class=""><strong><span style="border-bottom:0.05em solid">Почвы: </span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81af-ab66-c1c8531b4cc8" class="bulleted-list"><li style="list-style-type:disc">Центральные черноземы</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f0-8cc7-f9c4377b0994" class="bulleted-list"><li style="list-style-type:disc">Южные черноземы</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81fc-ab15-d2498cbdda4c" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815e-8073-d85476379279" class=""><strong><span style="border-bottom:0.05em solid">Растения:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8121-aaa5-c281c986e60d" class="bulleted-list"><li style="list-style-type:disc">Ковыль</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81bb-a5c5-c8271682f9ab" class="bulleted-list"><li style="list-style-type:disc">Типчак</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8190-8adb-f0020e6cb1bd" class="bulleted-list"><li style="list-style-type:disc">Тюльпаны и прочие луковичные</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8102-bc37-ee4870004f7f" class="bulleted-list"><li style="list-style-type:disc">Полынь</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81dc-9605-e5d1e9ae3c5e" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ff-9d0a-eeffb8cc711f" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e4-90a6-cbf822bd33f6" class="">Центральные черноземы - одни из самых плодородных почв в мире, поэтому растениеводство в этом поясе процветает, как и в лесостепях. Зерновые, масличные (подсолнечник, рапс), кормовые (кукуруза, сахарная свекла), плодово-овощные.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817f-abb7-da25e973c6af" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816a-8d83-e3d7abec21ba" class=""><strong><span style="border-bottom:0.05em solid">Альтернативные названия степей, использующиеся на разных континентах:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8110-8c35-de2a262ea39f" class="numbered-list" start="1"><li>Прерия - североамериканская степь</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8187-a4fb-f148ec1e3533" class="numbered-list" start="2"><li>Пампа - южноамериканская степь (в районе залива Ла-Плата)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81e7-b38c-eee35f284d6c" class="numbered-list" start="3"><li>Пушта - степь на Среднедунайской равнине (самая западная степь в Евразии)</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8133-8f18-e04dad5629ad" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8179-9bf7-c5a8d5e57280" class=""><strong><span style="border-bottom:0.05em solid">Экологические проблемы:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a8-96d8-cd265d434177" class="">Водная эрозия, истощение почв, загрязнение почвы удобрениями и пестицидами</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8139-ad4b-d8d1953f1e8f" class="">Первозданные степные ландшафты на сегодняшний день можно увидеть практически только в ООПТ. Практически все степи распаханы.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8173-b9ba-e7a6de5b01a1" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-8148-a8d8-e422cf2bd91c" class="">8. Полупустыни</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8156-97b4-da7f618366cf" class="image"><a href="Untitled%2014.png"><img style="width:576px" src="Untitled%2014.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8168-bad0-f7728f94c706" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-814f-94b0-fabf1b765309" class="bulleted-list"><li style="list-style-type:disc">Аридный климат (Коэффициент увлажнения ~= 0.2, менее 400 мм осадков)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8178-817b-d4240f1ed90b" class="bulleted-list"><li style="list-style-type:disc">Очень жаркое лето (25 градусов и выше)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8103-8e0c-e57514b40e1c" class="bulleted-list"><li style="list-style-type:disc">При этом температуры зимой все еще спокойно могут быть отрицательными</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8195-9ebe-c8864b30a416" class="bulleted-list"><li style="list-style-type:disc">Засоление почв</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-817b-a2ad-c7470448c837" class="bulleted-list"><li style="list-style-type:disc">Растительность не сомкнута</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-811b-bc57-de71c05183b3" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816a-917e-d624e0cecce6" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8125-b798-cb4466a00c6d" class="bulleted-list"><li style="list-style-type:disc">Бурые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8107-bee2-f067bc151b03" class="bulleted-list"><li style="list-style-type:disc">Солончаки, солоди</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8116-a36e-c63c5dc630a7" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b1-8439-ee2d023d539b" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ac-acd3-f815e7f0e172" class="bulleted-list"><li style="list-style-type:disc">Ксерофитные травы</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818d-9429-c83575240989" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8139-afd9-e30c40ae580a" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81bf-b85a-fca0f7eb6c1a" class="">Распределено очень неравномерно, как и население. Неорошаемое растениеводство сосредоточено в оазисах и по речным долинам. Развито орошаемое растениеводство.</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f6-835c-eb92059d37b5" class="bulleted-list"><li style="list-style-type:disc">Бахчевые культуры (арбузы, дыни, тыквы, кабачки)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81af-94ae-ed001f0a5b01" class="bulleted-list"><li style="list-style-type:disc">Хлопчатник</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8173-9e04-e717ea567647" class="bulleted-list"><li style="list-style-type:disc">Плодово-овощные культуры</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81e2-a38c-ed82050c8cfa" class="bulleted-list"><li style="list-style-type:disc">Пастбищное животноводство</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a3-9169-cb14c2dc4f66" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8154-9bee-dcf01599760f" class="">Добыча газа, нефти, соли</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8170-9d02-f53a41c8912b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8114-881e-c773b8960d39" class=""><strong><span style="border-bottom:0.05em solid">Экологические проблемы:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-814a-adf8-c1bab4be7733" class="">Опустынивание. Причины - перенос песка ветром, сильная водная эрозия, перевыпас скота</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-8180-a5d6-c324ec7e77d4" class="">9. Пустыни умеренного пояса</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8185-9b37-cf8c8d249f00" class="image"><a href="Untitled%2015.png"><img style="width:707.9886474609375px" src="Untitled%2015.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818f-b9cd-e1de4915a213" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8100-bb48-d98ee93b2896" class="bulleted-list"><li style="list-style-type:disc">Очень сухо</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8122-b7e2-eed2e7fe321b" class="bulleted-list"><li style="list-style-type:disc">Летом средние температуры в районе +30</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f8-a341-e05795ff0e28" class="bulleted-list"><li style="list-style-type:disc">Переход через ноль зимой по прежнему возможен</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c2-8b87-cb3bd75c5156" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d0-ac0a-f92c25c63966" class=""><strong><span style="border-bottom:0.05em solid">Почвы</span></strong>: нет сплошного почвенного покрова</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8163-8eb0-d57fdd6a357a" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ab-ae54-e6f9ae00126b" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b5-b638-d1ccdc52a94e" class="bulleted-list"><li style="list-style-type:disc">Псаммофиты</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8132-922f-d472b9970b3e" class="bulleted-list"><li style="list-style-type:disc">Эфемеры и эфемероиды (весной пустыня на несколько дней расцветает)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8134-ba22-e2165dee9096" class="bulleted-list"><li style="list-style-type:disc">Растения с развитой корневой системой (длина корней верблюжьей колючки &gt;20м)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c6-b5a0-fd70d7e946ad" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8197-94a8-f4a3b6db7faa" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f6-9713-ea97810088ea" class="bulleted-list"><li style="list-style-type:disc">Верблюдоводство</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8174-9791-e1972bb7c34f" class="bulleted-list"><li style="list-style-type:disc">Оазисное земледелие</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8108-8f1c-ffac12038c58" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-8188-a014-c1de0c36c668" class="">10. Влажные субтропические леса (гемигилеи и муссонные леса)</h3></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ce-ba9f-fd613b89eaee" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81cf-9a8f-cc3c171b553a" class="bulleted-list"><li style="list-style-type:disc">Влажно (не менее 1000мм осадков в год), нет сухих сезонов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8183-b299-fd095598c7ba" class="bulleted-list"><li style="list-style-type:disc">Нет отрицательных температур</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81dc-8a59-e1bd31f82eaa" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-813e-b4a0-cd0d07e9306a" class="">Потому леса вечнозеленые (в более высоких широтах могут быть полулистопадными)</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b4-b804-ec2c96418ea2" class="image"><a href="Untitled%2016.png"><img style="width:707.9886474609375px" src="Untitled%2016.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8130-a500-ddf7030d1e8b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b6-8687-c6cde0b5c654" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8120-acf3-ec474336a444" class="bulleted-list"><li style="list-style-type:disc">Красноземы (в более низких широтах)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812c-900c-d9df32d5ce51" class="bulleted-list"><li style="list-style-type:disc">Желтоземы (в более высоких)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8172-a0e5-daf2e68a57f4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ee-8906-f0a89dae7913" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b3-9003-fb3eaf7831e1" class="bulleted-list"><li style="list-style-type:disc">Много ярусов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8180-b5be-fedcca2c43c1" class="bulleted-list"><li style="list-style-type:disc">Те же буки и дубы, но вечнозеленые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8173-8206-ff7393779592" class="bulleted-list"><li style="list-style-type:disc">Лавровые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812b-87f0-e20b68dc4ab2" class="bulleted-list"><li style="list-style-type:disc">Пальмовые</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8140-a554-deda0035243d" class="bulleted-list"><li style="list-style-type:disc">Эпифиты</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8189-a1c6-ced26072456b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819b-b740-d54ea4fdba70" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c3-8c46-f61fd1154bab" class="bulleted-list"><li style="list-style-type:disc">Почвы достаточно плодородны, выращиваются как полевые культуры, так и плодово-овощные</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8161-a2b3-c24be88e6558" class="bulleted-list"><li style="list-style-type:disc">Табак, чай</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c7-acae-e2ee78949018" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81a2-8e27-cf2188988336" class="">11. Средиземноморские жестколистные леса и редколесья</h3></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8139-be76-f986aeb226f0" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8110-98a6-e09a52447c22" class="bulleted-list"><li style="list-style-type:disc">Сухой сезон летом (до восьми месяцев)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81cf-a31e-c2043bb92f03" class="bulleted-list"><li style="list-style-type:disc">Дождливая, ветреная зима, средняя t примерно 10-15 градусов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8119-997d-f34529db5e09" class="bulleted-list"><li style="list-style-type:disc">САТ до 6000 градусов</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8170-9de3-da13453e07e7" class="image"><a href="Untitled%2017.png"><img style="width:672px" src="Untitled%2017.png"/></a><figcaption>Ксерофитные хвойные деревья</figcaption></figure></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81aa-a142-d9b76d8b1a83" class="image"><a href="Untitled%2018.png"><img style="width:672px" src="Untitled%2018.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8163-9506-ccd58797516b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c7-a973-d105f7c74592" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8165-acf5-f770a8330f6b" class="bulleted-list"><li style="list-style-type:disc">Коричневые</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819b-b468-d00045f670d6" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-811c-9e8f-d7b51dc6d225" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong><div class="indented"><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fb-95b2-da64fe4abd3f" class="bulleted-list"><li style="list-style-type:disc">Самые разнообразные кустарники</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c0-a28d-ff14d29ef098" class="bulleted-list"><li style="list-style-type:disc">Ксерофитные деревья</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8168-a6ad-fad56455c33f" class="bulleted-list"><li style="list-style-type:disc">Дуб каменный, дуб кермесовый и дуб пробковый</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-815d-9a46-cdcc50a60933" class="bulleted-list"><li style="list-style-type:disc">Олива европейская</li></ul></div></div></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8103-b4df-c96a0ca49e44" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81bb-a841-f276d206bbcc" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-815f-99a3-fcd389d65de7" class="bulleted-list"><li style="list-style-type:disc">Плодово-овощные</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8191-a521-e6664f94797b" class="bulleted-list"><li style="list-style-type:disc">Хлопок</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c9-a55d-e67550f33aaa" class="bulleted-list"><li style="list-style-type:disc">Масличные культуры (олива, в частности)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a2-90da-f4d17a9911ec" class="bulleted-list"><li style="list-style-type:disc">Виноградарство</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a8-885e-f6ed96b20709" class="bulleted-list"><li style="list-style-type:disc">Разведение Овец и Коз</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fd-b037-ffca5900fedd" class="bulleted-list"><li style="list-style-type:disc">Пчеловодство</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f9-b38e-d8b3bc96bf0a" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8198-a098-f349246cd01f" class=""><strong><span style="border-bottom:0.05em solid">Характерные ландшафты:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a4-9d62-ea96640620f7" class="bulleted-list"><li style="list-style-type:disc">Гаррига</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810c-8556-c5c5f2c99ee7" class="bulleted-list"><li style="list-style-type:disc">Маквис</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-817a-b461-cfe55389e25c" class="bulleted-list"><li style="list-style-type:disc">Чаппараль (США)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81dc-af37-d8eab32b50b8" class="bulleted-list"><li style="list-style-type:disc">Скрэб (Австралия)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8171-a5d4-e53d1a4b33c1" class="bulleted-list"><li style="list-style-type:disc">Шибляк</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c7-8d5c-f02cdfb20dcc" class="bulleted-list"><li style="list-style-type:disc">Фригана</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-814d-9516-d48f4ee6a1c1" class="bulleted-list"><li style="list-style-type:disc">Финбош (ЮАР)<div style="display:contents" dir="auto"><p id="1c73e57c-5871-8175-a0f1-e1dd1ea3fb98" class="">- названия для ксерофитных сообществ, формирующихся в Средиземноморском климате.</p></div></li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818d-9593-f3c1c7ffb688" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8155-b3f7-cf2ca5dee624" class=""><strong><span style="border-bottom:0.05em solid">Экологические проблемы:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8125-99b5-e0b93c2b1da5" class="">Опустынивание (Испания, в частности, единственная из европейских стран столкнулась с серьезной нехваткой пресной воды. Был принят Национальный гидрологический план, заключающийся, в частности, в перекачке вод реки Эбро в засушливые южные районы. Сейчас исполнение этого плана отложено, вместо этого в стране строятся новые опреснительные установки)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8137-b48c-febe9844cc75" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-81fa-8c54-ebb7f7255d23" class="">12. Саванны и редколесья</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8194-a617-f8cd94640487" class="image"><a href="Untitled%2019.png"><img style="width:672px" src="Untitled%2019.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815a-bbc8-c28de2454fce" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-811c-b9c5-db0a122356f3" class="bulleted-list"><li style="list-style-type:disc">Четкое разделение на сезон засухи и сезон дождей (иногда два)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-817c-9a3a-c6d8ce955cb7" class="bulleted-list"><li style="list-style-type:disc">В целом осадков достаточно много, но коэффициент увлажнения все равно меньше 1</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810c-bc7a-eda3a1f0851f" class="bulleted-list"><li style="list-style-type:disc">САТ 9000-11000 градусов</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b2-9164-c2fa0567d9c1" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f0-8756-d2f90818479f" class=""><strong><span style="border-bottom:0.05em solid">Почвы</span></strong>: </p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816f-aefd-c35d75f60a60" class="bulleted-list"><li style="list-style-type:disc">Красно-бурые</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8159-b9fe-ec681dd62b9c" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ad-9560-e17fca7bdc18" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8161-a7db-d2066d8a2b7d" class="bulleted-list"><li style="list-style-type:disc">Есть деревья и кустарники, в отличие от степей</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-811b-9f7e-e54efa04f923" class="bulleted-list"><li style="list-style-type:disc">Высокотравье</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8180-9a7b-d3a95afa4f69" class="bulleted-list"><li style="list-style-type:disc">Растительность все еще имеет ксерофитный характер (мелкие листья, клубни и т.п.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81dc-8056-f4418916436b" class="bulleted-list"><li style="list-style-type:disc">Варианты древесной растительности - баобабы (Мадагаскар, Мозамбик), акации (Африканские саванны), эвкалипты (австралийский скрэб/буш) </li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8176-8b43-eda0622786a9" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8153-a16b-fc8dd72ca2c7" class="">В саваннах крупные животные имеют эволюционное преимущество над мелкими, потому что вода есть далеко не везде, и до водопоя, как правило, нужно долго идти.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8177-a4a7-cc14b73c982b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ce-ab6e-f3ae51b61869" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8147-a7ab-e1dccb63b233" class="bulleted-list"><li style="list-style-type:disc">Батат, Ямс, Маниок, Просо и Сорго, Кукуруза.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812d-a1ad-ce42e9d6e8bf" class="bulleted-list"><li style="list-style-type:disc">Около источников воды (или с орошением) - можно выращивать даже рис или кофейное дерево</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8159-9a40-c3213f3d3f33" class="bulleted-list"><li style="list-style-type:disc">Пастбищное животноводство</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812a-bbc7-d8934727f291" class="bulleted-list"><li style="list-style-type:disc">Охота</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a2-ab0c-ef965ad2f734" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8162-962e-e3d5f20c03e8" class=""><strong><span style="border-bottom:0.05em solid">Альтернативные названия для зоны саванн и характерные ландшафты:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81a5-a434-e0c5efcfa496" class="numbered-list" start="1"><li><strong><span style="border-bottom:0.05em solid">Буш</span></strong> - неосвоенная человеком местность, поросшая низкорослыми деревьями и кустарниками. Термин появился в Австралии, используется также в Новой Зеландии (в основном на Южном острове), ЮАР, на Аляске.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81d0-8fed-d0904e72cfe5" class="numbered-list" start="2"><li><strong><span style="border-bottom:0.05em solid">Велд </span></strong>- засушливые плато в ЮАР в междуречье рек Лимпопо и Оранжевая + Вааль (сухие саванны). Есть Низкий, Средний (Кимберли), Верхний и Бушвелд (Севернее Йоханнесбурга и Претории)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8126-84dc-cae458aecc5e" class="numbered-list" start="3"><li><strong><span style="border-bottom:0.05em solid">Каатинга </span></strong>- белый лес. Регион с тропической листопадной редколесной растительностью на востоке Бразилии. Река Сан-Франсиску.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-815a-b93d-f7ca9a3943a2" class="numbered-list" start="4"><li><strong><span style="border-bottom:0.05em solid">Сахель </span></strong>- сухая саванна непосредственно к югу от Сахары. Сахельская пятерка - Мали, Нигер, Буркина-Фасо, Чад и Судан</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-817b-84a1-f2da12908941" class="numbered-list" start="5"><li><strong><span style="border-bottom:0.05em solid">Серраду </span></strong>(кампос серрадос) - саванна в Бразилии, к юго-западу от Каатинги. Самая биологически разнообразная саванна в мире. Есть также Кампос лимпос - южнее, деревьев меньше, переходит в пампу.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8191-9206-c3e7c59fe213" class="numbered-list" start="6"><li><strong><span style="border-bottom:0.05em solid">Льянос </span></strong>- тропические и субэкваториальные, достаточно влажные (сезонно; от 1000 до 2500 мм) равнины (степи и саванны) к востоку от Анд на территории Колумбии и Венесуэлы. Интенсивно используются для разведения КРС, страдают от водной эрозии. Главная река - Ориноко. количество осадков повышается с востока на Запад</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b1-b166-c71200d6dd7a" class="numbered-list" start="7"><li><strong><span style="border-bottom:0.05em solid">Эспиналь </span></strong>(тернистый) - колючие леса, сухие саванны в Аргентине, кольцом с юга окружают пампасы.</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819d-ae4f-d104b45c87ac" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8145-905a-f48fbf440fad" class=""><strong><span style="border-bottom:0.05em solid">Экологические проблемы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fc-9910-d2b502c9154f" class="bulleted-list"><li style="list-style-type:disc">Опустынивание<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8114-a531-e921b1f98ba7" class="image"><a href="Untitled%2020.png"><img style="width:480px" src="Untitled%2020.png"/></a><figcaption>Наступление пустыни в Сахеле, Африка</figcaption></figure></div></li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813d-85f4-cab221ad13a6" class="bulleted-list"><li style="list-style-type:disc">Браконьерство</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81dc-85d8-e55154f5fa9c" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-814c-98d2-d777ded45a13" class="">13. Тропические пустыни</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-816a-9159-ee2ac0eebde0" class="image"><a href="Untitled%2021.png"><img style="width:1026.8299560546875px" src="Untitled%2021.png"/></a><figcaption>Красное - тропические пустыни</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ae-a998-df2c0e9dc13e" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8147-9d31-ccbce5a576b7" class="bulleted-list"><li style="list-style-type:disc">Мало или нет осадков (0-250 мм)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a9-ad1b-e14019c478bd" class="bulleted-list"><li style="list-style-type:disc">Огромная испаряемость</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816c-b65a-df27fab437d7" class="bulleted-list"><li style="list-style-type:disc">Средняя температура лета более 30 градусов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8164-b3e9-c67448879c57" class="bulleted-list"><li style="list-style-type:disc">Средние максимумы температуры - далеко за 40 (Абсолютный максимум температуры воздуха на Земле зафиксирован в Долине смерти в 1913 году и составляет +56.7 градусов Цельсия).</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8172-821b-f5e5cf8d3723" class="image"><a href="Untitled%2022.png"><img style="width:1026.8199462890625px" src="Untitled%2022.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818e-abb4-dfaabf838623" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d3-bf07-f01bb487b1dd" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8166-ae12-e0478b61c7b6" class="">Почвенный покров не формируется из-за отсутствия сплошной растительности.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f7-a7f7-f62da838dbc4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8126-826a-ec5d80577f0a" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d4-a1e9-fcbfe106c3e8" class="bulleted-list"><li style="list-style-type:disc">Псаммофиты</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-815d-841d-f852a767fd53" class="bulleted-list"><li style="list-style-type:disc">Эфемеры и эфемероиды</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-810f-9743-c7b2abbaba7f" class="image"><a href="Untitled%2023.png"><img style="width:576px" src="Untitled%2023.png"/></a><figcaption>Вельвичия - реликтовое растение, эфемероид. В течении жизни формирует только два огромных листа. Влагу получает из туманов, которые часты в прибрежных районах пустыни Намиб. Является символом Намибии, изображено у нее на гербе.</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-810c-95a6-e329711a3739" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-813e-b502-c9311f02dae1" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c6-b8c3-d264b66e9f7b" class="bulleted-list"><li style="list-style-type:disc">Верблюдоводство (в т.ч. кочевое)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-811f-898b-eec4c0eaa8f8" class="bulleted-list"><li style="list-style-type:disc">Оазисное земледелие (фиговая пальма, в частности)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8191-8133-feb5f573c929" class="bulleted-list"><li style="list-style-type:disc">В последние годы - интенсивное высокотехнологичное орошаемое земледелие (поля-кружки) в Израиле, Саудовской Аравии и других достаточно богатых для такого развлечения странах</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8106-b9b9-f7e363528007" class="image"><a href="Untitled%2024.png"><img style="width:432px" src="Untitled%2024.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818b-95c9-fec59a2638e8" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8105-8b73-dfb3b21b257f" class=""><strong><span style="border-bottom:0.05em solid">Характерные для аридных регионов ландшафты:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81f0-9c46-ff760f8f4d7c" class="numbered-list" start="1"><li><strong><span style="border-bottom:0.05em solid">Такыр</span></strong><strong> </strong>- засохший растрескавшийся верхний слой почвы, образующийся при высыхании глинистых засоленных грунтов.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b8-8567-d91fbe6a68b4" class="image"><a href="Untitled%2025.png"><img style="width:996.8099975585938px" src="Untitled%2025.png"/></a></figure></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81e5-8ff8-e0af2e8ee150" class="numbered-list" start="2"><li><strong><span style="border-bottom:0.05em solid">Бэдленд</span></strong> - местность с сильно расчлененным эрозией рельефом, непригодная для сельского хозяйства, строительства, да и просто для передвижения.<div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-817b-942e-f68613064cb8" class="image"><a href="Untitled%2026.png"><img style="width:680px" src="Untitled%2026.png"/></a></figure></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-812f-ad31-fc52240d037f" class="numbered-list" start="3"><li><strong><span style="border-bottom:0.05em solid">Гамады </span></strong>- каменистые пустыни (Сахара и Ближний восток). Дефляция. Растительность практически отсутствует.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-811c-a554-c91f9dae3cf7" class="numbered-list" start="4"><li><strong><span style="border-bottom:0.05em solid">Эрг </span></strong>- песчаное море (только в тропических пустынях)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81f7-977b-f76aea819ae4" class="numbered-list" start="5"><li><strong><span style="border-bottom:0.05em solid">Кевиры </span></strong>(в Иране) - глинистые пустынные равнины с солончаками, затопляемые редкими дождями.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8174-a836-ca521c2b3be1" class="numbered-list" start="6"><li><strong><span style="border-bottom:0.05em solid">Дешты </span></strong>- собирательное Иранское название любых засушливых равнин и плоскогорий (Деште-Кевир, Деште-Лут и др.)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81bb-8df6-e2381c5e210a" class="numbered-list" start="7"><li><strong><span style="border-bottom:0.05em solid">Шоры </span></strong>- бессточные впадины с солончаками в Средней Азии, Казахстане и в Закавказье</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81ae-ac70-e4a89d4be7dd" class="numbered-list" start="8"><li><strong><span style="border-bottom:0.05em solid">Шотты </span></strong>- бессточные впадины с солончаками на севере Сахары</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-812a-b60d-d60c7383a10c" class="numbered-list" start="9"><li><strong><span style="border-bottom:0.05em solid">Себха </span></strong>(в Сахаре) - то же, что и такыр в Азии.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8102-b8fa-fd947f82ff13" class="numbered-list" start="10"><li><strong><span style="border-bottom:0.05em solid">Серир </span></strong>- глинистая пустыня (в Сахаре). В Ливии есть одноименное гигантское месторождение нефти.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-817e-8819-f835079df556" class="numbered-list" start="11"><li><strong><span style="border-bottom:0.05em solid">Рег </span></strong>- пустыня, сложенная гравием и галькой.</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817b-9e57-e67127a76cee" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-8176-9c45-e3e787b5136d" class="">14. Влажные экваториальные леса (гилеи)</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8173-a851-df524e459c5c" class="image"><a href="Untitled%2027.png"><img style="width:1026.8199462890625px" src="Untitled%2027.png"/></a><figcaption>Распространение гилеи в мире</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8149-9e9c-d77e64fdc84f" class=""><strong><span style="border-bottom:0.05em solid">Особенности климата:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c3-b63a-c46711a3dba6" class="bulleted-list"><li style="list-style-type:disc">Очень тепло (25), температура одинакова круглый год</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81cf-911c-fc06bc407797" class="bulleted-list"><li style="list-style-type:disc"> Много осадков, тоже круглый год</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-811a-8741-f2099ea8aae6" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8157-a91c-fdb14a5714bd" class=""><strong><span style="border-bottom:0.05em solid">Почвы:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818e-9407-d7d7577d26b1" class="">Красные ферралитные (латеритные коры выветривания)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e1-b3b2-d5e946fc5c20" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a8-982a-cac27b192254" class=""><strong><span style="border-bottom:0.05em solid">Растительность:</span></strong></p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81c6-99fd-fc897c73d0d4" class="image"><a href="Untitled%2028.png"><img style="width:1026.8199462890625px" src="Untitled%2028.png"/></a></figure></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8192-8e15-e5440f8e6b28" class="bulleted-list"><li style="list-style-type:disc">ОЧЕНЬ много ярусов (только древесных 3-5)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d4-9b32-cea2aa395f94" class="bulleted-list"><li style="list-style-type:disc">ОГРОМНОЕ видовое разнообразие (2/3 всех видов планеты)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ba-b3a9-e136548db646" class="bulleted-list"><li style="list-style-type:disc">Эпифиты</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f7-b741-d8ba72a47f32" class="">
+</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816e-ade6-c38c9d523fd6" class="bulleted-list"><li style="list-style-type:disc">“Легкие планеты” (на самом деле, эту роль следует отдать океанам)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ac-a9fa-fc93275bef3e" class="bulleted-list"><li style="list-style-type:disc">Различные ценные породы деревьев (красное дерево, например)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8120-87db-d0c34070631b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a2-9036-eaa34f9ddd92" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81da-9371-d7c7eda6af2b" class="bulleted-list"><li style="list-style-type:disc">Подсечно-огневое земледелие (масличная и кокосовая пальмы, кофейное дерево, гевея (каучуконос) и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8179-94fa-eacce2752db9" class="bulleted-list"><li style="list-style-type:disc">Охота и собирательство</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817e-8014-e79b2bd7873d" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ea-9272-d58321e671bf" class="">В латеритных корах выветривания - алюминиевые и железные руды (бокситы и магнетиты соответственно)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8168-a5a1-ee223e69358c" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a5-8639-f64530a9bcb1" class=""><strong><span style="border-bottom:0.05em solid">Характерные ландшафты:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8172-84a9-cb5596710945" class="bulleted-list"><li style="list-style-type:disc"><strong><span style="border-bottom:0.05em solid">Сельва </span></strong>- название, принятое для гилей в бассейне Амазонки</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ba-863b-dd8f1bad59bb" class="bulleted-list"><li style="list-style-type:disc"><strong><span style="border-bottom:0.05em solid">Варзеа </span></strong>- сезонно затапливаемая белыми водами сельва (в поймах рек)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8110-b478-e5f1927a11a5" class="bulleted-list"><li style="list-style-type:disc"><strong><span style="border-bottom:0.05em solid">Игапо </span></strong>—затапливается черными водами (меньше взвешенных отложений)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818d-a8ef-cdc8f0ba0101" class="bulleted-list"><li style="list-style-type:disc"><strong>Терра-фирма</strong> - приводораздельные, не затапливаются</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8175-a148-c9f2e793c63f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d8-b4e9-c46495ffb947" class=""><strong><span style="border-bottom:0.05em solid">Экология:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810d-8836-ea99b061c5c8" class="bulleted-list"><li style="list-style-type:disc">Очень быстрое сокращение площади лесов из-за подсечно-огневого земледелия.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8128-9663-f09ebac52b02" class="bulleted-list"><li style="list-style-type:disc">Браконьерство</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ca-b0dc-ce9178df703c" class="">
+</p></div><div style="display:contents" dir="auto"><h3 id="1c73e57c-5871-817b-89d7-f9a69142051f" class="">15. Арктические и антарктические пустыни</h3></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81d4-bf1c-d73f53b44ea7" class="image"><a href="Untitled%2029.png"><img style="width:480.0000305175781px" src="Untitled%2029.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8123-a518-dc2da4c66be4" class="">Нет растительного и почвенного покрова, крайне маленькое население, полное отсутствие сельского хозяйства.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d5-9ed5-ec8c59c67b6f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b7-b9c1-e3d7ad094d8e" class=""><strong><span style="border-bottom:0.05em solid">Экологические проблемы:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f0-937e-dc894a8e9989" class="bulleted-list"><li style="list-style-type:disc">Таяние льдов вследствие глобального потепления</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818b-b9d8-c8aefc10a986" class="bulleted-list"><li style="list-style-type:disc">Браконьерство</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8118-9192-f65dcfaffcd2" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a0-92d8-c9d6c89381ba" class="">
+</p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81a6-9eba-cddd573e4f17" class="numbered-list" start="1"><li>Бокаш (”роща” по французски) - особый ландшафт, поля и луга, разделенные лесополосами</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81db-af01-f9bef913af48" class="numbered-list" start="2"><li>Падь - горная балка (на Дальнем Востоке)</li></ol></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
